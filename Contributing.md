@@ -1,11 +1,33 @@
-## Install Prerequisites
-
-
+## Install Dev Prerequisites
+Install Node.js, then clone the repository and run:
+```
+   npm install -g typescript
+   npm install -g sass
+   npm install -g typedoc
+   npm install -g uglify-js
+   npm install -g clean-css-cli
+   npm install
+```
 
 ## Backend
 
-The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), which is a superset of Javascript. The run-time environment is Node.js, express is used to serve static assets, and socket.io is used to send data between the client and server.
+The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
+Node.js, express to serve static assets, and socket.io to send data between the client and server. The markup is written in Pug.
 
 ## Frontend
 
 The frontend of OpenWerewolf uses Sass and JQuery. 
+
+## Documentation
+
+The documentation is written using Typedoc. Run ./build -d to generate documentation.
+
+## Build for release/deployment
+
+Run ./build -r to create a release folder (Ensure you have deleted any existing release folder beforehand).
+You can then run ```node release/app.js```
+## Run development version
+```
+   tsc
+   node app.js
+```
