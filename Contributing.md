@@ -8,7 +8,6 @@ Install Node.js, then clone the repository and run:
    npm install -g clean-css-cli
    npm install
 ```
-
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
