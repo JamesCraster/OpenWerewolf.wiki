@@ -1,1 +1,1 @@
-
+This is the OpenWerewolf wiki. There isn't much here at the moment, but I plan to write a few pages to add to the [documentation](https://jamescraster.github.io/OpenWerewolf/index.html)
