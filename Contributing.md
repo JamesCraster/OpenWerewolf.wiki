@@ -15,7 +15,7 @@ Node.js, express to serve static assets, and socket.io to send data between the 
 
 ## Frontend
 
-The frontend of OpenWerewolf uses Sass and JQuery. 
+The frontend of OpenWerewolf uses Sass, JQuery and socket.io. 
 
 ## Documentation
 
