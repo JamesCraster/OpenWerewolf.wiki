@@ -11,7 +11,7 @@ Install Node.js, then clone the repository and run:
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
-Node.js, express to serve static assets, and socket.io to send data between the client and server. The markup is written in Pug.
+Node.js, express to serve static assets, and socket.io to send data between the client and server. The markup is written in Pug. I use express-session and connect-redis to store sessions.
 
 ## Frontend
 
