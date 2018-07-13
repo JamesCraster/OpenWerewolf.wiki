@@ -3,7 +3,7 @@ Contribute to OpenWerewolf : Core for core/client changes.
 
 Contribute to OpenWerewolf : Games for game changes.
 
-**I will not accept contributions to this repository**, because I need the core and games to be licensed separately.
+**Do not contribute to this repository**, because I need the core and games to be developed and licensed separately.
 ## Install Dev Prerequisites
 Install Node.js, then clone the repository and run:
 ```
