@@ -3,7 +3,7 @@ Contribute to OpenWerewolf : Core for core/client changes.
 
 Contribute to OpenWerewolf : Games for game changes.
 
-**Do not contribute to this repository**, because I need the core and games to be developed and licensed separately.
+**Please do not contribute to this repository**, because I need the core and games to be developed and licensed separately.
 ## Install Dev Prerequisites
 Install Node.js, then clone the repository and run:
 ```
@@ -17,11 +17,11 @@ Install Node.js, then clone the repository and run:
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
-Node.js, express to serve static assets, and socket.io to send data between the client and server. The markup is written in Pug. I use express-session and connect-redis to store sessions.
+Node.js, express to serve static assets, and socket.io to send data between the client and server. The markup is written in Pug. I use express-session and connect-redis to store sessions. The database is MySQL. Bcrypt is used to encrypt passwords.
 
 ## Frontend
 
-The frontend of OpenWerewolf uses Sass, JQuery and socket.io. 
+The frontend of OpenWerewolf uses Semantic UI, Sass, JQuery, React and socket.io. 
 
 ## Documentation
 
