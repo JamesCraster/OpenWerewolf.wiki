@@ -4,9 +4,11 @@ Install Node.js, then clone the repository and run:
    npm install -g typescript
    npm install -g sass
    npm install -g typedoc
-   npm install -g uglify-js
-   npm install -g clean-css-cli
-   npm install
+   npm install --save-dev babel-cli babel-preset-react
+```
+Then run:
+```
+  npm install
 ```
 ## Backend
 
@@ -26,10 +28,12 @@ The documentation is written using Typedoc. Run ./build -d to generate documenta
 Run ./build -r to create a release folder (Ensure you have deleted any existing release folder beforehand).
 You can then run ```node release/app.js```
 ## Run during development
-If on mac or gnu/linux you can use:
+On mac or linux you can use:
 ```
    ./watch
 ```
+To watch for changes, and then run ```node app.js``` when needed.
+
 Otherwise:
 ```
    sass Client/main.scss Client/main.css
