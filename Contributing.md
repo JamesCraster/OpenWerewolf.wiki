@@ -26,6 +26,11 @@ The documentation is written using Typedoc. Run ./build -d to generate documenta
 Run ./build -r to create a release folder (Ensure you have deleted any existing release folder beforehand).
 You can then run ```node release/app.js```
 ## Run during development
+If on mac or gnu/linux you can use:
+```
+   ./watch
+```
+Otherwise:
 ```
    sass Client/main.scss Client/main.css
    tsc
