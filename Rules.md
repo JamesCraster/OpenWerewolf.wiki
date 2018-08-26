@@ -1,11 +1,17 @@
 ## OneDay
 
 There is 1 role per person, and 3 roles in the middle which no one has.
-Each role does something, and they act in the order they appear in the list.
+Each role does something, and they act in the order they appear in the list in game.
 
 ### Roles:
 
+### _Evil team:_
+
 Werewolf: wakes up and sees who the other werewolves are, if there are any.
+
+Minion: knows who the werewolves are, but they don't see him. His death does not cause a loss for the evil team.
+
+### _Town team:_
 
 Doppleganger: looks at someone else's role and becomes that role, then does their action.
 
@@ -25,5 +31,8 @@ Insomniac: gets to look at their own role after everybody else has acted.
 Villager: does nothing.
 
 Mason: wakes up and sees who the other masons are, if there are any.
- 
 
+### _Unaligned_
+
+Jester: wins if they die. If they die, everyone else loses, even the evil team.
+ 
