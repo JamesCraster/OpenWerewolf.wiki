@@ -1,17 +1,28 @@
 ## OneDay
 
-There is 1 role per person, and 3 roles in the middle which no one has.
-Each role does something, and they act in the order they appear in the list in game.
+Everyone has a role. Then there are 3 roles in the middle which no one has.
+Each role does one thing, and they act in the order they appear in the list in game.
+
+### Trial:
+
+Everyone gets to vote for one person to kill. 
+
+* The person with the most votes dies. (If there is a tie, the people with the most votes die.)
+* It takes at least 2 votes to kill someone.
+
+Edge case: if no-one is a werewolf, town wins if they do not kill anyone, and town loses if they kill an innocent person. 
 
 ### Roles:
 
-### _Evil team:_
+### _Evil team: (Wins if no werewolf dies\*)_
 
 Werewolf: wakes up and sees who the other werewolves are, if there are any.
 
 Minion: knows who the werewolves are, but they don't see him. His death does not cause a loss for the evil team.
 
-### _Town team:_
+\* _If the jester is killed, everyone loses, even the evil team._
+
+### _Town team: (Wins if a werewolf dies)_
 
 Doppleganger: looks at someone else's role and becomes that role, then does their action.
 
