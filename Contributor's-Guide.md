@@ -1,15 +1,27 @@
-## Install Dev Prerequisites
-Install Node.js, then clone the repository and run:
+# Building OpenWerewolf from source
+Clone the repository:
 ```
-   npm install -g typescript
-   npm install -g sass
-   npm install -g typedoc
-   npm install --save-dev babel-cli babel-preset-react
+   git clone https://www.github.com/JamesCraster/OpenWerewolf
+   cd OpenWerewolf
 ```
-Then run:
+Now [install Node.js](https://nodejs.org/en/download/) for your platform (the LTS version is recommended.)  
+Now install development prerequisites using npm:
+```
+   sudo npm install -g typescript
+   sudo npm install -g sass
+   sudo npm install -g typedoc
+   sudo npm install -g babel-cli babel-preset-react
+```
+Then run within the OpenWerewolf directory to install dependencies:
 ```
   npm install
 ```
+Now build and run OpenWerewolf:
+```
+  npm run build
+  npm start
+```
+Now navigate to [localhost:8081](https://localhost:8081) and OpenWerewolf is running!
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
@@ -21,7 +33,7 @@ The frontend of OpenWerewolf uses Semantic UI, Sass, JQuery, React and socket.io
 
 ## Documentation
 
-The documentation is written using Typedoc. Run ./build -d to generate documentation.
+The documentation is written using Typedoc. Run `npm run builddocs` to generate documentation.
 
 ## Build for release/deployment
 
