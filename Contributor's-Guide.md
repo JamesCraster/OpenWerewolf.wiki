@@ -23,6 +23,25 @@ Now build and run OpenWerewolf:
   npm start
 ```
 Now navigate to [localhost:8081](https://localhost:8081) and OpenWerewolf is running!
+
+## Useful Scripts
+
+```
+   npm run build       - this builds OpenWerewolf
+   npm run watch       - this builds and runs OpenWerewolf, and rebuilds and restarts whenever it detects 
+                         changes
+   npm run watch:debug - watches OpenWerewolf in 'debug mode' which reduces turn timers, 
+                         allows multiple players in a single browser
+   npm run watch:database - watches OpenWerewolf in 'database mode' which runs the database, allowing 
+                            logins/registers
+   npm run start (or start:debug or start:database) - runs OpenWerewolf (in the respective mode)
+   npm run release - creates release zip which can be distributed (delete the release folder afterwards or it 
+                     will create compile errors!)
+   npm run builddocs - builds the Typedoc documentation 
+   npm run test - runs tests, you will need Selenium Webdriver and broken-link-checker (on npm)
+
+```
+
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
@@ -35,21 +54,3 @@ The frontend of OpenWerewolf uses Semantic UI, Sass, JQuery, React and socket.io
 ## Documentation
 
 The documentation is written using Typedoc. Run `npm run builddocs` to generate documentation.
-
-## Build for release/deployment
-
-Run ./build -r to create a release folder (Ensure you have deleted any existing release folder beforehand).
-You can then run ```node release/app.js```
-## Run during development
-On mac or linux you can use:
-```
-   ./watch
-```
-To watch for changes, and then run ```node app.js``` when needed.
-
-Otherwise:
-```
-   sass Client/main.scss Client/main.css
-   tsc
-   node app.js
-```
