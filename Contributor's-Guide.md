@@ -5,6 +5,7 @@ Clone the repository:
    cd OpenWerewolf
 ```
 Now [install Node.js](https://nodejs.org/en/download/) for your platform (the LTS version is recommended.)  
+Then [install Redis](https://redis.io/download) for your platform (the 'stable' version is recommended)  
 Now install development prerequisites using npm:
 ```
    sudo npm install -g typescript
