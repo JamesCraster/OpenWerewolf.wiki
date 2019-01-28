@@ -6,12 +6,13 @@ Clone the repository:
 ```
 Now [install Node.js](https://nodejs.org/en/download/) for your platform (the LTS version is recommended.)  
 Then [install Redis](https://redis.io/download) for your platform (the 'stable' version is recommended)  
-Now install development prerequisites using npm:
+Now install development prerequisites using npm (you can paste these into your terminal):
 ```
    sudo npm install -g typescript
    sudo npm install -g sass
    sudo npm install -g typedoc
    sudo npm install -g babel-cli babel-preset-react
+   sudo npm install -g webpack-cli
 ```
 Then run within the OpenWerewolf directory to install dependencies:
 ```
@@ -41,7 +42,11 @@ Now navigate to [localhost:8081](https://localhost:8081) and OpenWerewolf is run
    npm run test - runs tests, you will need Selenium Webdriver and broken-link-checker (on npm)
 
 ```
+## Mobile Client
 
+To build the local multiplayer mobile client, `cd Mobile` and `npm run build`, then visit [localhost:8081/mobile](https://localhost:8081/mobile) (any mobile device will be automatically redirected to this)
+
+# Technologies
 ## Backend
 
 The backend of OpenWerewolf is written entirely in [Typescript](https://www.typescriptlang.org/), using
@@ -49,7 +54,7 @@ Node.js, express to serve static assets, and socket.io to send data between the 
 
 ## Frontend
 
-The frontend of OpenWerewolf uses Semantic UI, Sass, JQuery, React and socket.io. 
+The desktop client of OpenWerewolf is also written in Typescript and uses Semantic UI, Sass, JQuery, React and socket.io. The mobile client is written using Semantic-UI-React, create-react-app and socket.io.
 
 ## Documentation
 
