@@ -1,4 +1,31 @@
 # Building OpenWerewolf from source
+For Ubuntu 20.04:
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install curl
+sudo apt install git
+
+#install python2 (needed for node in ubuntu 20.04)
+sudo add-apt-repository universe
+sudo apt-get update
+sudo apt-get install python2
+
+#installing node 10x from PPA
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+#install openwerewolf
+git clone https://www.github.com/JamesCraster/OpenWerewolf.git/
+cd OpenWerewolf
+npm install
+sudo npm install -g sass
+npm run build
+sudo apt-get install redis-server
+npm run start debug
+
+then visit localhost:8081 and it runs!
+```
 Clone the repository:
 ```
    git clone https://www.github.com/JamesCraster/OpenWerewolf
