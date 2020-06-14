@@ -26,6 +26,7 @@ npm run start debug
 
 then visit localhost:8081 and it runs!
 ```
+#Instructions for other systems in general:
 Clone the repository:
 ```
    git clone https://www.github.com/JamesCraster/OpenWerewolf
